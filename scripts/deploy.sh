@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Déploie (crée ou remplace) les objets XML du dossier objects/ via l'API REST de midPoint.
 # Usage : MP_PASS='motdepasse' ./scripts/deploy.sh [fichier.xml ...]
-set -euo pipefail
+set -u
 cd "$(dirname "$0")/.."
 MP_URL=${MP_URL:-http://localhost:8080/midpoint}
 MP_USER=${MP_USER:-administrator}
