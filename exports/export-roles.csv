@@ -1,0 +1,20 @@
+﻿oid;nom;type;description;inductions
+00000000-0000-0000-0000-000000000004;Superuser;Système;Role that gives user full authorization in MidPoint.;
+00000000-0000-0000-0000-000000000008;End user;Système;Role authorizing end users to log in, change their passwords and review assigned accounts. Note: This role definition is just an example. It should be tailored for each specific deployment.;
+00000000-0000-0000-0000-00000000000a;Approver;Système;Role authorizing users to make approval decisions on work items.;
+00000000-0000-0000-0000-00000000000b;Reviewer;Système;Role authorizing users to make decisions on certification cases.;
+00000000-0000-0000-0000-00000000000c;Delegator;Système;Role authorizing users to delegate their own privileges to any other user.;
+e2000000-0000-0000-0000-000000000001;Odoo - Utilisateur interne;Rôle applicatif;Accès de base à Odoo (consultation de sa fiche employé, discussions). Groupe(s) Odoo : base.group_user.;Compte Odoo, groupes 1
+e2000000-0000-0000-0000-000000000002;Odoo - CRM : commercial;Rôle applicatif;Module CRM/Ventes : gestion de ses propres pistes et opportunités. Groupe(s) Odoo : sales_team.group_sale_salesman.;Compte Odoo, groupes 21
+e2000000-0000-0000-0000-000000000003;Odoo - CRM : responsable;Rôle applicatif;Module CRM/Ventes : accès à toutes les pistes, rapports et configuration de l'équipe. Groupe(s) Odoo : sales_team.group_sale_manager.;Compte Odoo, groupes 23
+e2000000-0000-0000-0000-000000000004;Odoo - RH : agent;Rôle applicatif;Module Employés : gestion des fiches employés. Groupe(s) Odoo : hr.group_hr_user.;Compte Odoo, groupes 24
+e2000000-0000-0000-0000-000000000005;Odoo - Facturation;Rôle applicatif;Module Facturation : création et suivi des factures clients. Groupe(s) Odoo : account.group_account_invoice.;Compte Odoo, groupes 28
+e2000000-0000-0000-0000-000000000006;Odoo - Administrateur;Rôle applicatif;Administration complète d'Odoo (paramètres, droits d'accès). Rôle privilégié. Groupe(s) Odoo : base.group_system, base.group_erp_manager.;Compte Odoo, groupes 4,2
+e2000000-0000-0000-0000-000000000007;Odoo - Facturation : administrateur;Rôle applicatif;Module Facturation : administration complete. Groupe(s) Odoo : account.group_account_manager.;Compte Odoo, groupes 30
+e3000000-0000-0000-0000-000000000001;Employé;Rôle métier;Tout salarié présent dans l'export RH : accès de base à Odoo.;Odoo - Utilisateur interne
+e3000000-0000-0000-0000-000000000002;Agent commercial;Rôle métier;Commerciaux des départements Ventes directes (11100) et indirectes (11200) : module CRM.;Odoo - CRM : commercial
+e3000000-0000-0000-0000-000000000003;Manager commercial;Rôle métier;Responsables commerciaux (code métier S006) : CRM en mode responsable.;Odoo - CRM : commercial | Odoo - CRM : responsable
+e3000000-0000-0000-0000-000000000004;Comptable back-office;Rôle métier;Département Back-office (12200) : module Facturation.;Odoo - Facturation
+e3000000-0000-0000-0000-000000000005;Direction;Rôle métier;Membres de la direction (codes métier B0xx) : accès au module RH.;Odoo - RH : agent
+e3000000-0000-0000-0000-000000000006;Administrateur Odoo;Rôle métier;Administrateurs de l'ERP. Rôle privilégié : AUCUNE attribution automatique, affectation manuelle uniquement.;Odoo - Administrateur
+e3000000-0000-0000-0000-000000000007;Responsable comptable;Rôle métier;Responsable du service comptable : administration du module Facturation. Attribution manuelle.;Odoo - Utilisateur interne | Odoo - Facturation : administrateur

@@ -1,0 +1,29 @@
+﻿login;nom complet;matricule;statut;rôles attribués;rôles effectifs (directs + induits)
+administrator;midPoint Administrator;;enabled;Superuser;Superuser
+rrussell;Roger Russell;018;enabled;Employé;Employé | Odoo - Utilisateur interne
+iirvine;Isabella Irvine;009;enabled;Manager commercial | Agent commercial | Employé;Agent commercial | Employé | Manager commercial | Odoo - CRM : commercial | Odoo - CRM : responsable | Odoo - Utilisateur interne
+mmorgan;Max Morgan;013;enabled;Direction | Employé;Direction | Employé | Odoo - RH : agent | Odoo - Utilisateur interne
+ssimpson;Sophia Simpson;019;enabled;Direction | Employé;Direction | Employé | Odoo - RH : agent | Odoo - Utilisateur interne
+oowen;Oliver Owen;015;enabled;Employé;Employé | Odoo - Utilisateur interne
+eevans;Erin Evans;005;enabled;Employé;Employé | Odoo - Utilisateur interne
+wwalker;William Walker;023;enabled;Employé;Employé | Odoo - Utilisateur interne
+bbrown;Bob Brown;002;enabled;Employé;Employé | Odoo - Utilisateur interne
+tturner;Thomas Turner;020;enabled;Manager commercial | Agent commercial | Employé;Agent commercial | Employé | Manager commercial | Odoo - CRM : commercial | Odoo - CRM : responsable | Odoo - Utilisateur interne
+uunderhi;Uma Underhill;021;enabled;Employé;Employé | Odoo - Utilisateur interne
+ffox;Frank Fox;006;enabled;Employé;Employé | Odoo - Utilisateur interne
+ddavies;David Davies;004;enabled;Employé;Employé | Odoo - Utilisateur interne
+llewis;Lily Lewis;012;enabled;Direction | Employé;Direction | Employé | Odoo - RH : agent | Odoo - Utilisateur interne
+zzimmerm;Zed Zimmerman;026;enabled;Employé;Employé | Odoo - Utilisateur interne
+kknowles;Kate Knowles;011;enabled;Employé;Employé | Odoo - Utilisateur interne
+bmartin;Bruno Martin;027;disabled;Employé | Comptable back-office;Comptable back-office | Employé | Odoo - Facturation | Odoo - Utilisateur interne
+hharris;Harry Harris;008;enabled;Comptable back-office | Employé;Comptable back-office | Employé | Odoo - Facturation | Odoo - Utilisateur interne
+aanderso;Alice Anderson;001;enabled;Direction | Employé;Direction | Employé | Odoo - RH : agent | Odoo - Utilisateur interne
+xxanadu;Xenia Xanadu;024;enabled;Employé;Employé | Odoo - Utilisateur interne
+ccooper;Carol Cooper;003;enabled;Employé;Employé | Odoo - Utilisateur interne
+jjones;Jack Jones;010;enabled;Agent commercial | Employé;Agent commercial | Employé | Odoo - CRM : commercial | Odoo - Utilisateur interne
+yyoung;Yasmine Young;025;enabled;Employé;Employé | Odoo - Utilisateur interne
+pphillip;Peter Phillips;016;enabled;Employé;Employé | Odoo - Utilisateur interne
+nnewman;Nathan Newman;014;enabled;Employé;Employé | Odoo - Utilisateur interne
+vvickers;Violet Vickers;022;enabled;Comptable back-office | Employé;Comptable back-office | Employé | Odoo - Facturation | Odoo - Utilisateur interne
+qquinn;Quentin Quinn;017;enabled;Employé;Employé | Odoo - Utilisateur interne
+ggreen;George Green;007;enabled;Administrateur Odoo | Employé;Administrateur Odoo | Employé | Odoo - Administrateur | Odoo - Utilisateur interne
